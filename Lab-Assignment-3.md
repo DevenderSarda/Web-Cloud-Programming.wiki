@@ -1,10 +1,11 @@
-**ADVANCED SOFTWARE ENGINEERING - LAB ASSIGNMENT 2**
+**Web-Cloud-Programming - LAB ASSIGNMENT 2**
 
 **Name: DEVENDER SARDA**
 
-**CLASS ID: 82**
+**SSO ID: dspc8**
 
 **UMKC Student ID: 16243492**
+
 ***
 
 **Question 1:** Create Wireframes and a web application with at least 3 pages

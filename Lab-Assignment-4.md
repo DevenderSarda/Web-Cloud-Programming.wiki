@@ -1,4 +1,4 @@
-**Web-Cloud-Programming - LAB ASSIGNMENT 1**
+**Web-Cloud-Programming - LAB ASSIGNMENT 4**
 
 **Name: DEVENDER SARDA**
 
@@ -7,36 +7,50 @@
 **UMKC Student ID: 16243492**
 ***
 
-Created a device agnostic (responsive) shopping cart web application which can be accessed on any device - laptop, iPad and mobile devices. The app basically allows user to select category and time period based on which it dynamically populates sub categories of items. On selection of any sub category will display the item with an image and description.
-
-User can place the order by clicking on the item image, which redirects user to order summary page. Item details like ship date, price, order # etc., are displaced on this page.
+Created an android application which has social oauth along with normal registration. The application has multiple pages during registration and on successful login, user is navigated to home page of the application where the user can go through different views of the application.
 
 ***
 
-[Select Category](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/1.png)
+[Main Page](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%204/Documentation/Main%20Page.png)
 
-![Select Category](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/1.png)
+![Main Page](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%204/Documentation/Main%20Page.png)
 
-[Select Time Period](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/2.png)
+[Sign In Page](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%204/Documentation/Login%20Page.png)
 
-![Select Time Period](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/2.png)
+![Sign In Page](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%204/Documentation/Login%20Page.png)
 
-[Select Sub Category](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/3.png)
+[Sign Up Page](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%204/Documentation/Signup%20Page.png)
 
-![Select Sub Category](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/3.png)
+![Sign Up Page](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%204/Documentation/Signup%20Page.png)
 
-[Item Description](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/4.png)
+[Facebook Oauth](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%204/Documentation/Oauthfb1.jpeg)
 
-![Item Description](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/4.png)
+![Facebook Oauth](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%204/Documentation/Oauthfb1.jpeg)
 
-[Order Screen](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/5.png)
+[Registration Page](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%204/Documentation/Details%20Page.png)
 
-![Order Screen](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/5.png)
+![Registration Page](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%204/Documentation/Details%20Page.png)
 
-[Mobile Layout 1](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/1-Mobile.png)
+[Registration Page 2](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%204/Documentation/Goal%20Page.png)
 
-![Mobile Layout 1](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/1-Mobile.png)
+![Registration Page 2](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%204/Documentation/Goal%20Page.png)
 
-[Mobile Layout 2](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/2-Mobile.png)
+[Home Page](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%204/Documentation/Screenshot_2017-04-10-20-48-07-940.jpeg)
 
-![Mobile Layout 2](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%201/Documentation/2-Mobile.png)
+![Home Page](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%204/Documentation/Screenshot_2017-04-10-20-48-07-940.jpeg)
+
+[Validation 1](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%204/Documentation/validation1.png)
+
+![Validation 1](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%204/Documentation/validation1.png)
+
+[Validation 2](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%204/Documentation/validation2.png)
+
+![Validation 2](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%204/Documentation/validation2.png)
+
+[Validation 3](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%204/Documentation/validation3.png)
+
+![Validation 3](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%204/Documentation/validation3.png)
+
+[Validation 4](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%204/Documentation/validation4.png)
+
+![Validation 4](https://github.com/DevenderSarda/Web-Cloud-Programming/blob/master/Lab%204/Documentation/validation4.png)

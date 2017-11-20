@@ -7,7 +7,7 @@
 **UMKC Student ID: 16243492**
 ***
 
-Created an android application which has social oauth along with normal registration. The application has multiple pages during registration and on successful login, user is navigated to home page of the application where the user can go through different views of the application.
+Created an android application which has social oauth along with normal registration. The application has multiple pages during registration and on successful login, user is navigated to home page of the application where the user can go through different views of the application. Added Guradian News Api and Books API to fetch latest news based on searched keyword. Books API gets data from google books api and shows it to the user.
 
 ***
 
